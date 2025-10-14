@@ -68,10 +68,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=almighty55555&theme=tokyonight" alt="streak" />
-</p>
-
 ---
 
 ## 🏆 Achievements
